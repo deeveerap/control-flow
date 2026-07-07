@@ -1,0 +1,19 @@
+MkDocs is a lightweight, static site generator designed for creating project and technical documentation using Markdown files.
+
+Components
+ Markdown – content (.md files)
+ mkdocs.yml – site configuration
+ Theme – controls look and feel (Material is the most popular)
+ Plugins – search, diagrams, extensions, etc.
+
+Installation:
+pip install mkdocs
+pip install mkdocs-material
+
+mkdocs new my-project
+cd my-project
+
+mkdocs serve
+mkdocs serve -a 0.0.0.0:port
+
+mkdocs build
